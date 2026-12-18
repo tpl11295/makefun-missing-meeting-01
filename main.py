@@ -9,6 +9,7 @@ import os
 TEXT = "I didn't forget the meeting \u2014 I just gave it the same priority it gave my last three emails."
 
 assert TEXT.count(".") == 1, "entry must be a single sentence"
+assert "!" not in TEXT and "?" not in TEXT, "entry must be a single sentence"
 assert len(TEXT.split()) <= 20, f"entry must be <=20 words, got {len(TEXT.split())}"
 assert 1 <= len(TEXT) <= 150, f"entry must be 1-150 chars, got {len(TEXT)}"
 
